@@ -1,0 +1,152 @@
+:root {
+    --dashboard-primary: #1f2937;
+    --dashboard-accent: #2563eb;
+    --dashboard-border: #d6dae1;
+    --dashboard-muted: #6b7280;
+    --dashboard-background: #f4f6f8;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--dashboard-background);
+    color: var(--dashboard-primary);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.navbar {
+    background: var(--dashboard-primary) !important;
+    border-bottom: 1px solid #111827;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.navbar .nav-link {
+    color: #e5e7eb;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #ffffff;
+}
+
+main.container {
+    max-width: 1180px;
+}
+
+.card,
+.table-responsive,
+.card-body,
+.card-header {
+    border-color: var(--dashboard-border) !important;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(31, 41, 55, 0.06);
+}
+
+.card-header {
+    padding: 1rem 1.25rem;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.btn {
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: var(--dashboard-accent);
+    border-color: var(--dashboard-accent);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.btn-outline-primary {
+    color: var(--dashboard-accent);
+    border-color: var(--dashboard-accent);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    background: var(--dashboard-accent);
+    border-color: var(--dashboard-accent);
+}
+
+.form-label {
+    margin-bottom: 0.45rem;
+    color: var(--dashboard-primary);
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    min-height: 44px;
+    border-color: #b8bec8;
+    border-radius: 7px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--dashboard-accent);
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.12);
+}
+
+.input-group .form-control {
+    border-right: 0;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    border-bottom: 2px solid var(--dashboard-primary);
+    color: var(--dashboard-primary);
+    font-size: 0.82rem;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    border-color: #e5e7eb;
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background: #eef2f7;
+}
+
+footer {
+    color: var(--dashboard-muted);
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+@media (max-width: 767.98px) {
+    main.container {
+        padding-right: 0.75rem;
+        padding-left: 0.75rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    .table {
+        min-width: 850px;
+    }
+}
